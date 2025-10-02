@@ -44,7 +44,6 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Drinks_3.cs" />
-    <Compile Include="Enum_dz3\Enum_4.cs" />
     <Compile Include="Enum_dz3\Enum_DaysOfWeek.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
