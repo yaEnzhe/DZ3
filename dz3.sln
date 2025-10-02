@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "dz3", "dz3\dz3.csproj", "{8233DC03-5F3E-4D8D-96D8-4AD2F5ED1005}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tumakov3", "Tumakov3\Tumakov3.csproj", "{2F5D7351-2211-4617-974A-435685F0A3B5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8233DC03-5F3E-4D8D-96D8-4AD2F5ED1005}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8233DC03-5F3E-4D8D-96D8-4AD2F5ED1005}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8233DC03-5F3E-4D8D-96D8-4AD2F5ED1005}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8233DC03-5F3E-4D8D-96D8-4AD2F5ED1005}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2F5D7351-2211-4617-974A-435685F0A3B5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2F5D7351-2211-4617-974A-435685F0A3B5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2F5D7351-2211-4617-974A-435685F0A3B5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2F5D7351-2211-4617-974A-435685F0A3B5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A750A5D3-B019-441A-AF2C-CF65925B5AAC}
+	EndGlobalSection
+EndGlobal
